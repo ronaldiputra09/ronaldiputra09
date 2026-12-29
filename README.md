@@ -1,35 +1,21 @@
-<p align="center"><a href="[https://anuraghazra.github.io](https://www.linkedin.com/in/ronaldiputra09/)"><img width="60%" alt="welcome" src="./welcome.png" /></a></p>
-<p align="center">I'm a Flutter Developer, Web Developer and UI/UX Designer from 🇮🇩</p>
+# Ronaldi Putra
 
-<!--
-**ronaldiputra09/ronaldiputra09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Flutter & Laravel developer · Palembang, Indonesia**
 
-Here are some ideas to get you started:
+I build mobile apps and web dashboards. My work spans interface design in Figma, Flutter development at Diskominfo Ogan Ilir, and PHP tools for developers integrating Indonesian QR payments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" width="85%" src="https://github-readme-stats.vercel.app/api?username=ronaldiputra09&show_icons=true&theme=transparent" alt="Ronal's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ronaldiputra09&layout=compact&theme=vision-friendly-dark" /></a> |
-| ------------- | ------------- |
-<hr>
+[Message me on LinkedIn](https://www.linkedin.com/in/ronaldiputra09/) to discuss a project or a role. Tell me who will use the product and what they need to do.
 
-### ℹ️ About Me :
+## Selected work
 
-- 💼 Flutter Developer at [Diskominfo Ogan Ilir](https://oganilirkab.go.id/)
+### [Ditonton](https://github.com/ronaldiputra09/ditonton-flutter) · Flutter, Dart, Cubit
 
-- 💬 Ask me about Flutter or Laravel [Click here](https://www.linkedin.com/in/ronaldiputra09/)
+I extended Dicoding’s movie catalog starter project to support TV series. Viewers can search for shows, explore recommendations and save titles to a watchlist. The [CI workflow](https://github.com/ronaldiputra09/ditonton-flutter/actions/workflows/ci.yml) runs static analysis and automated tests on pushes and pull requests.
 
-- 👨‍🎓 Management degree at [University PGRI Palembang](https://univpgri-palembang.ac.id/)
+### [QRIS Converter](https://github.com/ronaldiputra09/convert_qris_static_to_dynamic) · PHP, Composer
 
-<hr>
+This package lets a checkout app set the amount on a QR payment so customers can scan without typing the total. It validates the QRIS data, applies optional fees and recalculates the checksum. The [Laravel example](https://github.com/ronaldiputra09/convert_qris_static_to_dynamic#dokumentasi-laravel) walks through the integration from route to form.
 
-### :hammer_and_wrench: Languages and Tools :
-<a href="#">
-    <img src="https://skillicons.dev/icons?i=dart,flutter,figma,vscode,laravel,php,bootstrap,js" />
-  </a>
+### [Catatan Keuangan](https://github.com/ronaldiputra09/catatan-keuangan) · Laravel, Filament
+
+I built this practice dashboard to track income and expenses in rupiah. Users can attach receipt images, search by category and sort transactions by date or amount. [Explore the transaction form and table](https://github.com/ronaldiputra09/catatan-keuangan/blob/main/app/Filament/Resources/TransactionResource.php).
